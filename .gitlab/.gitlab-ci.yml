@@ -27,6 +27,15 @@ lint:eslint:
             codequality: gl-codequality.json
         expire_in: 1 hour
 
+lint:spell:
+    stage: lint
+    image: node:22-alpine
+    before_script:
+        - npm ci --cache .npm --prefer-offline
+    script:
+        - npm run check-spell
+    dependencies: []
+
 test:e2e:
     image: node:22
     stage: test
