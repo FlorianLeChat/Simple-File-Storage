@@ -5,6 +5,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import type { Session } from "next-auth";
 import type { Metadata } from "next";
 import { useTranslations } from "next-intl";
@@ -29,7 +30,18 @@ export default function Header( {
 		<header className="mb-auto flex items-center gap-4 p-4 max-sm:mt-4 max-sm:flex-col">
 			{/* Titre du site */}
 			<h1 className="text-2xl font-semibold max-sm:w-full max-sm:max-w-fit max-sm:truncate">
-				<Link href="/">💾 {meta.title as string}</Link>
+				<Link href="/" className="flex items-center gap-2">
+					<Image
+						src="/assets/favicons/favicon.svg"
+						alt=""
+						width={28}
+						height={28}
+						className="size-7 shrink-0"
+						unoptimized
+					/>
+
+					<span className="truncate">{meta.title as string}</span>
+				</Link>
 			</h1>
 
 			<nav className="flex gap-4 sm:ml-auto">

@@ -1,6 +1,4 @@
-# 💾 Simple File Storage
-
-![Logo](.gitlab/images/logo.png)
+# 📂 Simple File Storage
 
 ![HTML](.gitlab/badges/html.svg)
 ![CSS](.gitlab/badges/css.svg)

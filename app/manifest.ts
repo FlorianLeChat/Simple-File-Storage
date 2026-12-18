@@ -15,6 +15,11 @@ export default async function manifest(): Promise<MetadataRoute.Manifest>
 		background_color: "#020817",
 		icons: [
 			{
+				src: "/assets/favicons/favicon.svg",
+				type: "image/svg+xml",
+				sizes: "any"
+			},
+			{
 				src: "/assets/favicons/16x16.webp",
 				type: "image/webp",
 				sizes: "16x16"

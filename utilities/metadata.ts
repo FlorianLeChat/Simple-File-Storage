@@ -53,6 +53,11 @@ export async function fetchMetadata(): Promise<Metadata & { source: string }>
 		icons: {
 			icon: [
 				{
+					url: "/assets/favicons/favicon.svg",
+					type: "image/svg+xml",
+					sizes: "any"
+				},
+				{
 					url: "/assets/favicons/16x16.webp",
 					type: "image/webp",
 					sizes: "16x16"

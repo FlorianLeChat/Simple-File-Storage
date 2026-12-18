@@ -27,7 +27,7 @@ lint:eslint:
             codequality: gl-codequality.json
         expire_in: 1 hour
 
-lint:spell:
+lint:cspell:
     stage: lint
     image: node:22-alpine
     before_script:
