@@ -176,7 +176,7 @@ export default async function Page( {
 							className="text-xl font-bold"
 							direction="down"
 						>
-							{messages( "index.features.title_3" )}
+							{messages( "index.features.title_4" )}
 						</FadeText>
 
 						<FadeText
@@ -185,7 +185,7 @@ export default async function Page( {
 							className="text-muted-foreground"
 							direction="down"
 						>
-							{messages( "index.features.description_3" )}
+							{messages( "index.features.description_4" )}
 						</FadeText>
 					</li>
 
