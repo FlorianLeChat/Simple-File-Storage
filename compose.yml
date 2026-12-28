@@ -27,7 +27,7 @@ services:
             resources:
                 limits:
                     pids: 64
-                    cpus: "0.5"
+                    cpus: "2"
                     memory: 256M
 
     proxy:
@@ -54,7 +54,7 @@ services:
             resources:
                 limits:
                     pids: 1024
-                    cpus: "0.5"
+                    cpus: "1"
                     memory: 256M
         ports:
             - "${PORT:-80}:80"
@@ -86,7 +86,7 @@ services:
             resources:
                 limits:
                     pids: 64
-                    cpus: "1"
+                    cpus: "2"
                     memory: 512M
         build:
             target: production
